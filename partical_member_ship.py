@@ -1,6 +1,5 @@
-﻿
-#admins list 
 
+#admins list 
 
 
 
@@ -46,4 +45,11 @@ if name in admins :
         print(" -> wrong option")
 
 else :
-    print("you are not admin ❌")
+    status=input("you are not admin ❌ ,do you want me to add you (yes or no) ? \n").strip().lower()
+    if status == "yes" :
+        admins.append(name)
+        print("\n you have been added")
+        print(f'\n -> {admins} \n')
+
+    else :
+        print("ok,you are not added")
