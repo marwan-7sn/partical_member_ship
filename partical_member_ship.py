@@ -1,7 +1,7 @@
 ﻿
 #admins list 
 
-from os import remove
+
 
 
 admins=["marwan","mohamed","soha","haroon","⭐ asya"]
